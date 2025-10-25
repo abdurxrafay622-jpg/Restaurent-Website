@@ -1,0 +1,35 @@
+@media(max-width:1024px) {
+
+}
+@media(max-width:991px) {
+  .text-content{
+    width: 100%;
+  }
+
+  /* navbrand */
+  .navigation-wrap .navbar-brand img
+  {
+  height: 3.8125rem;
+  }
+
+  .navigation-wrap{
+    text-align: center;
+    background-color: var(--white-color);
+  }
+  .navigation-wrap .nav-link
+  {
+    line-height: 1.875rem;
+  }
+
+  /* banner design */
+  .top-banner
+  {
+    padding: 9.375rem 0 9.375rem;
+  }
+}
+@media(max-width:767px) {
+
+}
+@media(max-width:330px) {
+
+}
